@@ -1,10 +1,10 @@
 {
   "dataType": "live",
-  "updatedAt": "2026-11-23T14:57:45.451070+00:00",
+  "updatedAt": "2026-11-29T23:52:20.013613+00:00",
   "fiscalYear": "2026-03",
-  "nodeCount": 3791,
-  "indexCount": 3856,
-  "linkCount": 27391,
+  "nodeCount": 3825,
+  "indexCount": 3857,
+  "linkCount": 27492,
   "coreNodeCount": 180,
   "coreLinkCount": 1465
 }
